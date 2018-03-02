@@ -7,7 +7,9 @@ sudo apt-get install build-essential cmake git libgtk2.0-dev pkg-config libavcod
 sudo apt-get install python3.4-dev
 
 mkdir OpenCV-tmp
+
 cd OpenCV-tmp
+
 git clone https://github.com/Itseez/opencv.git
 
 mv opencv opencv-3
@@ -19,5 +21,7 @@ make -j $(nproc --all)
 sudo make install
 
 after install type python3 into your terminal
+
 in the interaction window type import cv2 followed by enter
+
 you should not get any errors
