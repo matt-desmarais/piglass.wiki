@@ -14,6 +14,10 @@ git clone https://github.com/Itseez/opencv.git
 
 mv opencv opencv-3
 
+mkdir build
+
+cd build
+
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../opencv-3
 
 make -j $(nproc --all)
